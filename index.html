@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Enrollment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Course Enrollment</h1>
+
+    <button class="theme-toggle"id="themeToggle">
+        <span class="dark-label">Dark </span>
+        <span class="light-label"> Light</span>
+        <span class="toggle-knob"></span>
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="form-card">
+      <h2>Student Registration</h2>
+      <p>Enroll in your favourite course</p>
+
+      <form id="enrollmentForm" novalidate>
+
+        <label>Full Name</label>
+        <input type="text" id="fullName" placeholder="Enter your name">
+        <small class="error" id="nameError"></small>
+
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <small class="error" id="emailError"></small>
+
+        <label>Age</label>
+        <input type="number" id="age" placeholder="Enter your age">
+        <small class="error" id="ageError"></small>
+
+        <label>Password</label>
+        <div class="password-box">
+          <input type="password" id="password" placeholder="Create password">
+          <button type="button" class="show-btn" data-target="password">Show</button>
+        </div>
+        <small class="error" id="passwordError"></small>
+
+        <label>Confirm Password</label>
+        <div class="password-box">
+          <input type="password" id="confirmPassword" placeholder="Confirm password">
+          <button type="button" class="show-btn" data-target="confirmPassword">Show</button>
+        </div>
+        <small class="error" id="confirmError"></small>
+
+        <label>Select Course</label>
+        <select id="course">
+          <option value="">Choose a course</option>
+          <option>Web Development</option>
+          <option>Python Programming</option>
+          <option>Graphic Designing</option>
+          <option>UI/UX Design</option>
+          <option>Artificial Intelligence</option>
+        </select>
+        <small class="error" id="courseError"></small>
+
+        <button type="submit" class="submit-btn">Enroll Now</button>
+
+        <p id="message"></p>
+      </form>
+    </section>
+
+    <section class="students-card">
+      <h2>Enrolled Students</h2>
+      <div class="total-box">
+        Total Students: <span id="totalStudents">0</span>
+      </div>
+      <div id="studentsList"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
